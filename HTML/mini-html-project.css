@@ -1,0 +1,50 @@
+.positions div {
+  width: 70px;
+  height: 70px;
+  background-color: red;
+  margin: 10px;
+}
+section {
+  display: inline-block;
+}
+
+.pos-relative {
+  top: 200px;
+  left: 200px;
+  width: 70px;
+  height: 70px;
+  position: fixed;
+  background-color: yellow !important;
+}
+
+/* .smiley-face {
+  width: 400px;
+  height: 400px;
+  background-color: yellow;
+  border-radius: 50%;
+}
+.mouth {
+  width: 200px;
+  height: 60px;
+  background-color: brown;
+  position: absolute;
+  left: 100px;
+  top: 280px;
+  border-radius: 0 0 30px 30px;
+}
+.eyes {
+  position: relative;
+}
+.left-eye,
+.right-eye {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background-color: #000;
+  border-radius: 50%;
+  top: 100px;
+  left: 100px;
+}
+.right-eye {
+  left: 250px;
+} */

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assessment one</title>
+  </head>
+  <body>
+    <!-- QUESTION 3 - FEEDBACK FORM -->
+    <form action="/server">
+      <h1>Feedback Form</h1>
+      <div>
+        <label for="name">Name : </label>
+        <input
+          type="text"
+          name="fname"
+          id="name"
+          placeholder="write your name"
+        />
+      </div>
+
+      <div>
+        <label for="email">Email : </label>
+        <input
+          type="email"
+          name="email"
+          id="email"
+          placeholder="write your email"
+        />
+      </div>
+
+      <div>
+        <label for="msg">Message : </label> <br />
+        <textarea name="msg" id="msg" placeholder="write message"></textarea>
+      </div>
+
+      <div>
+        <h3>Rate us out of 5 :</h3>
+        <input type="radio" id="one" name="one" />
+        <label for="one">1</label><br />
+        <input type="radio" id="two" name="two" />
+        <label for="two">2</label><br />
+        <input type="radio" id="three" name="three" />
+        <label for="three">3</label><br />
+        <input type="radio" id="four" name="four" />
+        <label for="four">4</label><br />
+        <input type="radio" id="five" name="five" />
+        <label for="five">5</label>
+      </div>
+
+      <div>
+        <button type="submit">Send your message</button>
+      </div>
+    </form>
+
+    <hr />
+    <!-- QUESTION 2 -->
+    <form action="/server">
+      <div>
+        <label for="name">Name : </label>
+        <input type="text" name="fname" id="name" />
+      </div>
+
+      <div>
+        <label for="sex">Sex : </label>
+        <input type="radio" id="male" name="gender" />
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" />
+        <label for="female">Female</label>
+      </div>
+
+      <div>
+        <label for="country">Country: </label>
+        <select name="country" id="country">
+          <option value="in">India</option>
+          <option value="fr">France</option>
+          <option value="ae">UAE</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="msg">Message : </label> <br />
+        <textarea name="msg" id="msg" placeholder="write message"></textarea>
+      </div>
+
+      <div>
+        <input id="sub" name="sub" type="checkbox" />
+        <label for="sub">Subscribe ? </label>
+      </div>
+
+      <div>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+
+    <hr />
+
+    <!-- QUESTION 1 -->
+    <table border="black">
+      <caption>
+        Student Information
+      </caption>
+
+      <tr>
+        <th rowspan="6">Info</th>
+        <th rowspan="2">name</th>
+        <th colspan="2">Address</th>
+      </tr>
+      <tr>
+        <th>city</th>
+        <th>house</th>
+      </tr>
+      <tr>
+        <td>A</td>
+        <td>Delhi</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>B</td>
+        <td>Mumbai</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>C</td>
+        <td>Kolkata</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>D</td>
+        <td>Pune</td>
+        <td>4</td>
+      </tr>
+    </table>
+  </body>
+</html>

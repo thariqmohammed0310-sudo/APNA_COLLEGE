@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- FORMS -->
+
+    <form action="/server">
+      <label for="volume">select the volume range</label>
+      <input
+        type="range"
+        id="volume"
+        min="0"
+        max="100"
+        step="20"
+        value="vol"
+        name="volume"
+      />
+      <button>submit</button>
+    </form>
+    <hr />
+
+    <form action="/server">
+      <select name="profession" id="profession">
+        <option value="student">student</option>
+        <option value="dev">developer</option>
+      </select>
+
+      <button>submit</button>
+    </form>
+    <hr />
+
+    <form action="/server">
+      <input type="radio" id="thariq" name="customer" value="tha" />
+      <label for="thariq">thariq</label>
+
+      <input type="radio" id="sidhan" name="customer" value="sid" />
+      <label for="sidhan">sidhan</label>
+
+      <input type="radio" id="fazil" name="customer" value="faz" />
+      <label for="fazil">Fazil</label>
+
+      <button>submit</button>
+    </form>
+
+    <hr />
+
+    <form action="/server">
+      <input type="checkbox" id="age" name="age" />
+      <label for="age">Iam 18 + </label>
+      <button>Submit</button>
+    </form>
+
+    <hr />
+
+    <form action="https://www.google.com/search">
+      <input type="text" name="q" placeholder="Search in google" />
+      <button>Submit</button>
+    </form>
+
+    <hr />
+    <!-- TABLE -->
+
+    <table border="blue">
+      <caption>
+        A test table with merged cells
+      </caption>
+      <thead>
+        <tr>
+          <td rowspan="2"></td>
+          <th colspan="2">Average</th>
+          <th rowspan="2">Red Eyes</th>
+        </tr>
+        <tr>
+          <th>Height</th>
+          <th>Weight</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Males</td>
+          <td>1.9</td>
+          <td>0.003</td>
+          <td>40%</td>
+        </tr>
+        <tr>
+          <td>Females</td>
+          <td>1.7</td>
+          <td>0.002</td>
+          <td>43%</td>
+        </tr>
+      </tbody>
+    </table>
+    <hr />
+
+    <!-- ROWSPAN - COLSPAN -->
+    <table border="black">
+      <caption>
+        Food Menu
+      </caption>
+      <thead>
+        <tr>
+          <th rowspan="2">item</th>
+          <th colspan="2">price</th>
+        </tr>
+        <tr>
+          <th>inr</th>
+          <th>usd</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Frooti</td>
+          <td>2</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>Samoosa</td>
+          <td>2</td>
+          <td>2</td>
+        </tr>
+        <tr>
+          <td>pepsi</td>
+          <td>2</td>
+          <td>2</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h1>The sky is cloudy &#9729; &amp; it will rain &#9748; today</h1>
+
+    <h1>List of fruits</h1>
+
+    <ul>
+      <li>Apple <a href="">see an apple </a></li>
+      <li>Orange <a href="">see an orange </a></li>
+      <li>
+        Mango
+        <a
+          href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9DlqmZ1jNRfMGRAKXd2jJnqCOakg4ijugWWaiz-onig&s=10"
+          >see an mango
+        </a>
+      </li>
+    </ul>
+
+    <!-- question 1  -->
+    <p>"Hello World !</p>
+
+    <!-- Question 2  -->
+    <h1>Delta</h1>
+    <h2>Full Stack Web Development</h2>
+    <h3>MERN stack</h3>
+    <h4>Lets begin our coding journey</h4>
+
+    <!-- question 3 -->
+    <p>go to <a href="https://www.apnacollege.in/start">apna college</a></p>
+
+    <!-- Question 4 -->
+    <ol type="1">
+      <li>Deepak</li>
+      <li>Epsita</li>
+      <li>Lakshita</li>
+      <li>Tanmay</li>
+      <li>Agrim</li>
+    </ol>
+
+    <h1>
+      Pythagoras theorem says a <sup>2</sup> + b <sup>2</sup> = c <sup>2</sup>
+    </h1>
+    <h1>
+      Formula for glucose is C <sub>6</sub> H <sub>12</sub> O <sub>6</sub>
+    </h1>
+  </body>
+</html>

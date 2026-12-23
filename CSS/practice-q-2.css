@@ -1,0 +1,41 @@
+#mainTopic {
+  color: blue;
+}
+* {
+  text-align: center;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: Georgia;
+}
+
+body > p {
+  background-color: cornflowerblue;
+  color: #fff;
+}
+
+div > button {
+  background-color: purple;
+  color: azure;
+
+  &:hover {
+    background-color: yellow;
+    color: blue;
+  }
+}
+
+p:nth-of-type(odd) {
+  color: yellow;
+}
+
+h1::first-letter {
+  color: red;
+}
+
+input[type="checkbox"]:checked + label {
+  color: darkgreen;
+}
