@@ -1,0 +1,54 @@
+.main-div {
+  width: 400px;
+  height: 400px;
+  border: 2px solid black;
+  margin: 20px auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-end;
+}
+.main-div div {
+  width: 150px;
+  height: 60px;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+}
+
+.main-div div h4,
+.main-div div p {
+  margin: 4px 0;
+}
+
+/* different heights (".main-div" is needed so these beat ".main-div div") */
+.main-div .orange {
+  height: 100px;
+}
+
+.main-div .blue {
+  height: 40px;
+}
+
+.main-div .purple {
+  height: 80px;
+}
+
+.orange {
+  background-color: orange;
+}
+
+.red {
+  background-color: red;
+}
+
+.blue {
+  background-color: blue;
+}
+
+.green {
+  background-color: green;
+}
+
+.purple {
+  background-color: purple;
+}
