@@ -1,0 +1,40 @@
+.container {
+  display: grid;
+  background-color: lightgray;
+  height: 100vh;
+  width: 100%;
+  gap: 10px;
+  /* box-sizing: border-box; */
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(12, 1fr);
+}
+body {
+  margin: 0;
+}
+.container div {
+  background-color: pink;
+}
+.header {
+  grid-column: 1/13;
+  grid-row: 1/2;
+}
+.footer {
+  grid-column: 1 / 13;
+  grid-row: 12 / 13;
+}
+.sidebar {
+  grid-row: 2/12;
+  grid-column: 1/4;
+}
+.ads {
+  grid-row: 2/12;
+  grid-column: 10/13;
+}
+.navigation {
+  grid-row: 2/3;
+  grid-column: 4/10;
+}
+.main {
+  grid-row: 3/12;
+  grid-column: 4/10;
+}

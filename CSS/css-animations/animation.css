@@ -1,0 +1,21 @@
+.animation-div {
+  width: 800px;
+  height: 300px;
+  background-color: pink;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center; /* vertical */
+  animation-name: fontAnimation;
+  animation-duration: 2s;
+  animation-iteration-count: 2;
+  animation-direction: alternate-reverse;
+}
+
+@keyframes fontAnimation {
+  from {
+    font-size: 10px;
+  }
+  to {
+    font-size: 20px;
+  }
+}
